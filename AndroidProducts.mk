@@ -15,25 +15,10 @@
 #
 
 PRODUCT_MAKEFILES := \
-        $(LOCAL_DIR)/rk3566_rgo/rk3566_rgo.mk \
-        $(LOCAL_DIR)/rk3566_32bit/rk3566_32bit.mk \
-        $(LOCAL_DIR)/rk3566_r/rk3566_r.mk \
-        $(LOCAL_DIR)/rk3568_r/rk3568_r.mk \
-        $(LOCAL_DIR)/rk3566_eink/rk3566_eink.mk \
-        $(LOCAL_DIR)/rk3566_einkw6/rk3566_einkw6.mk
+        $(LOCAL_DIR)/ltx6_tablet/ltx6_tablet.mk
 
 COMMON_LUNCH_CHOICES := \
-    rk3566_32bit-userdebug \
-    rk3566_32bit-user \
-    rk3566_rgo-userdebug \
-    rk3566_rgo-user \
-    rk3566_r-userdebug \
-    rk3566_r-user \
-    rk3568_r-userdebug \
-    rk3568_r-user \
-    rk3566_eink-userdebug \
-    rk3566_eink-user \
-    rk3566_einkw6-userdebug \
-    rk3566_einkw6-user
+    ltx6_tablet-userdebug \
+    ltx6_tablet-user
 
 

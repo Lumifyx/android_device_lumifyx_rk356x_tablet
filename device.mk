@@ -23,8 +23,8 @@ PRODUCT_PACKAGES += \
 
 $(call inherit-product-if-exists, vendor/rockchip/common/npu/npu.mk)
 
-BOARD_SEPOLICY_DIRS += device/rockchip/rk356x/sepolicy_vendor
-TARGET_SYSTEM_PROP += device/rockchip/rk356x/rk356x.prop
+BOARD_SEPOLICY_DIRS += device/lumifyx/rk356x/sepolicy_vendor
+TARGET_SYSTEM_PROP += device/lumifyx/rk356x/rk356x.prop
 # enable this for support f2fs with data partion
 BOARD_USERDATAIMAGE_FILE_SYSTEM_TYPE := f2fs
 
